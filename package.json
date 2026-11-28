@@ -1,0 +1,10 @@
+{
+  "name": "@mainteemoforsof/tp-probe",
+  "version": "0.0.1",
+  "description": "Throwaway package for trusted-publishing migration tests. Not for real use.",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "build": "echo no build"
+  }
+}
